@@ -1,0 +1,14 @@
+'''
+Personal Introduction
+
+- There are 3 variables required to store the data
+ *name(datatype-String)
+ *age (datatype-Int)
+ *hubby(datatype-String)
+
+- input() is used to take input from the user.
+- ' f"" ' is used to access the messgae directly.
+- print() is used to print the message.
+- Emojis such as 👋,😊 and 😄 are used 
+
+'''
