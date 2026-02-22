@@ -1,0 +1,43 @@
+GRADE CALCULATOR
+
+
+Test Cases:
+
+Test case_Type-1:
+1. Boundary Test Cases:
+Test Case	Input Mark	Expected Grade	   Expected Output
+TC01	      0	           F	            Result shown
+TC02	      32	       F	            Result shown
+TC03	      33	       D	            Result shown
+TC04	      44	       D	            Result shown
+TC05	      45	       C	            Result shown
+TC06	      59	       C	            Result shown
+TC07	      60	       B+	            Result shown
+TC08	      69	       B+	            Result shown
+TC09	      70	       B	            Result shown
+TC10	      79	       B	            Result shown
+TC11	      80	       A	            Result shown
+TC12	      89	       A	            Result shown
+TC13	      90	       A+	            Result shown
+TC14	      100	       A+	            Result shown
+       
+Test case_Type-2:
+2. Invalid Input Test Cases
+Test Case	Input Mark	       Expected Output
+TC15	      -1	          ❌ Invalid Marks
+TC16	      101	          ❌ Invalid Marks
+TC17	      999	          ❌ Invalid Marks
+
+
+Test case_Type-3:
+3. Typical User Cases 
+Test Case	Name	Roll	Mark	Expected
+TC18	  Aryan	     12	    85	    Grade A
+TC19	  Rahul	     7	    72	    Grade B
+TC20	  Neha	     21	    48	    Grade C
+
+
+4. Edge Behaviour Tests 
+Test Case	  Input	                Expected Behaviour
+TC21	    mark = "abc"	     Program crashes (ValueError) ⚠️
+TC22	    empty input	         Program crashes ⚠️
