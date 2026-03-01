@@ -1,0 +1,6 @@
+pandas>=2.0
+matplotlib>=3.7
+
+pandas is required for CSV reading and data analysis.
+
+matplotlib is optional if you want to add charts later.
