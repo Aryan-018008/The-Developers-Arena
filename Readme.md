@@ -1,6 +1,3 @@
-Here is a **professional `README.md`** for your project. You can paste this directly into your repo.
-
----
 
 # Sales Data Visualization with Matplotlib
 
@@ -114,13 +111,13 @@ visualizations/monthly_sales_trend.png
 Clone the repository:
 
 ```bash
-git clone 
+git clone https://github.com/Aryan-018008/The-Developers-Arena/tree/week4
 ```
 
 Navigate to project folder:
 
 ```bash
-cd sales-data-visualization
+cd TDA_WEEK4
 ```
 
 Install dependencies:
