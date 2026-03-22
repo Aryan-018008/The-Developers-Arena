@@ -1,0 +1,6 @@
+Install:-
+pip install -r requirement.txt
+
+
+Run:-
+python dashboard.py
