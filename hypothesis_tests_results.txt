@@ -1,0 +1,19 @@
+Hypothesis Testing Results
+
+1. T-Test:
+- Checks whether average revenue is significantly different from expected mean.
+- If p-value < 0.05 → statistically significant.
+
+2. Pearson Correlation:
+- Measures relationship between marketing spend and revenue.
+- Value ranges:
+  - 0 → no correlation
+  - 1 → strong positive
+  - -1 → strong negative
+
+3. ANOVA:
+- Compares revenue across multiple marketing spend groups.
+- If p-value < 0.05 → at least one group is significantly different.
+
+Conclusion:
+Interpret results based on p-values and business context.
