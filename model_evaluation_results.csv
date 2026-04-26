@@ -1,0 +1,4 @@
+Segment,Accuracy,Best Params
+0,0.85,"{'max_depth': 10, 'n_estimators': 100}"
+1,0.78,"{'max_depth': 5, 'n_estimators': 50}"
+2,0.82,"{'max_depth': None, 'n_estimators': 100}"
