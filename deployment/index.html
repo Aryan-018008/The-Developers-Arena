@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Churn Prediction</title>
+</head>
+<body>
+
+<h2>Customer Churn Prediction</h2>
+
+<form id="form">
+    <input type="text" id="features" placeholder="Enter comma-separated values">
+    <button type="submit">Predict</button>
+</form>
+
+<p id="result"></p>
+
+<script>
+document.getElementById("form").onsubmit = async function(e) {
+    e.preventDefault();
+
+    let features = document.getElementById("features").value.split(",");
+
+    let response = await fetch("http://127.0.0.1:5000/predict", {
+        method: "POST",
+        headers: {"Content-Type": "application/json"},
+        body: JSON.stringify({features: features})
+    });
+
+    let data = await response.json();
+    document.getElementById("result").innerText = "Prediction: " + data.churn_prediction;
+};
+</script>
+
+</body>
+</html>
